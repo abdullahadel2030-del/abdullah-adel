@@ -1,0 +1,3 @@
+<Solution>
+  <Project Path="BIKE STORE/BIKE STORE.csproj" />
+</Solution>
